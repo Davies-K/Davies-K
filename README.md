@@ -59,4 +59,4 @@ I've spent about 8 years building products end to end: Next.js and React on the 
 | **Mobile** | Flutter, Dart, BLoC/Cubit, SwiftUI, Android |
 | **AI** | Agentic workflows, MCP integrations, LLM and Whisper pipelines |
 | **Delivery** | Docker, AWS, GitHub Actions, Fastlane, Codemagic |
-| **Learning** | Rust, Kafka, PostGIS |
+| **Event-Driven-Arch** | Rust, Kafka, PostGIS |
