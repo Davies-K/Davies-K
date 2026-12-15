@@ -8,6 +8,16 @@ I've spent about 8 years building products end to end: Next.js and React on the 
 
 ---
 
+## What I'm building now: Outabout
+
+[![Outabout: exploring Berlin Cathedral on the 3D map](outabout-cathedral.gif)](https://outabout.geniusink.tech)
+
+A living 3D map of Berlin: what's on this week, from Christmas markets to nights out, and the story behind every landmark, one tap away. No ads, no tracking, no tutorial.
+
+**[Try it live: outabout.geniusink.tech](https://outabout.geniusink.tech)** · Next.js, Mapbox, Three.js
+
+---
+
 ## What I've built
 
 | Project | What it is | Built with |
